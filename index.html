@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce UI</title>
+    <style>
+        .container-big {
+            width: 2000px;
+            height: 999px;
+            align-items: center;
+            justify-content: center;
+            padding-left: 35px;
+
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fff;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fff;
+        }
+
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .header .location {
+            font-size: 35px;
+            font-weight: bold;
+            color: #0078ff;
+        }
+
+        .header .user {
+            font-size: 45px;
+            cursor: pointer;
+        }
+
+
+        .search-bar {
+            margin: 40px 5px;
+        }
+
+        .search-bar input {
+            width: 100%;
+            padding: 25px 25px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+
+
+        .banner {
+            background: linear-gradient(135deg, #0078ff, #004aad);
+            padding: 40px;
+            color: #fff;
+            text-align: center;
+        }
+
+        .banner h2 {
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+
+        .banner .partners {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .banner .partners img {
+            height: 40px;
+            background: #fff;
+            padding: 6px 12px;
+            border-radius: 6px;
+        }
+
+
+        .categories {
+            display: flex;
+            gap: 30px;
+            overflow-x: auto;
+            padding: 40px;
+            background: #f5f5f5;
+        }
+
+        .categories .cat-card {
+            min-width: 120px;
+            background: #0078ff;
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 23px;
+            flex-shrink: 0;
+        }
+
+
+        .categories .cat-card p {
+            margin: 5px 0 0;
+            font-size: 10px;
+            color: yellow;
+            font-weight: bold;
+        }
+
+
+        .products {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            overflow-x: auto;
+        }
+
+        .products-y {
+
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            overflow-x: auto;
+        }
+
+        .produts-x {
+
+
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            overflow-x: auto;
+        }
+
+
+
+        .product-card {
+            min-width: 180px;
+            border: 1px solid #eee;
+            border-radius: 10px;
+            padding: 12px;
+            background: #fff;
+            position: relative;
+            flex-shrink: 0;
+        }
+
+        .product-card-grocerry {
+            min-width: 180px;
+            border: 1px solid #eee;
+            border-radius: 10px;
+            padding: 12px;
+            background: #fff;
+            position: relative;
+            flex-shrink: 0;
+        }
+
+        .product-card-hotdeals {
+            min-width: 180px;
+            border: 1px solid #eee;
+            border-radius: 10px;
+            padding: 12px;
+            background: #fff;
+            position: relative;
+            flex-shrink: 0;
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 140px;
+            object-fit: contain;
+        }
+
+        .product-card-grocerry img {
+            width: 100%;
+            height: 140px;
+            object-fit: contain;
+        }
+
+        .product-card-hotdeals img {
+            width: 100%;
+            height: 140px;
+            object-fit: contain;
+        }
+
+
+        .discount {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: green;
+            color: #fff;
+            font-size: 12px;
+            padding: 4px 6px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+
+        .product-card h4 {
+            font-size: 14px;
+            margin: 8px 0 4px;
+        }
+
+        .product-card-grocerry h4 {
+            font-size: 14px;
+            margin: 8px 0 4px;
+        }
+
+        .product-card-hotdeals h4 {
+            font-size: 14px;
+            margin: 8px 0 4px;
+        }
+
+        .product-card p {
+            font-size: 12px;
+            color: #777;
+            margin: 2px 0;
+        }
+
+        .product-card-grocerry p {
+            font-size: 12px;
+            color: #777;
+            margin: 2px 0;
+        }
+
+        .product-card-hotdeals p {
+            font-size: 12px;
+            color: #777;
+            margin: 2px 0;
+        }
+
+        .price {
+            font-size: 14px;
+            font-weight: bold;
+            color: #000;
+        }
+
+        .price del {
+            color: #999;
+            font-size: 12px;
+            margin-left: 6px;
+        }
+
+
+        .add-btn {
+            background: #0078ff;
+            color: #fff;
+            border: none;
+            border-radius: 50%;
+            width: 32px;
+            height: 32px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            position: absolute;
+            top: 10px;
+            right: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container-big">
+        <div class="header">
+            <div class="location">📍 Add your location ▼</div>
+            <div class="user">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.vZ2Jcz-1jdgxnWlxqVlrKwHaHa?pid=Api&P=0&h=180"
+                    alt="location">
+            </div>
+        </div>
+
+
+        <div class="search-bar">
+            <input type="text" placeholder='Search for "Grapes"'>
+        </div>
+
+
+        <div class="banner">
+            <h2>Payment Partners</h2>
+            <div class="partners">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.F1KWkjTV30hnNUJy0XQ-kwHaEK?pid=Api&P=0&h=180"
+                    alt="ICICI Bank">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.paOb-5dVwBqHw4N9YZGn0wAAAA?pid=Api&P=0&h=180"
+                    alt="IDFC Bank">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.JjhQ9e0kF31meGKytGBvtQHaD4?pid=Api&P=0&h=180" alt="Simpl">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.prRHSJ_WNe6Y0wR3Aj9-EgHaHa?pid=Api&P=0&h=180"
+                    alt="Amazon Pay">
+            </div>
+        </div>
+
+
+        <div class="categories">
+            <div class="cat-card">Fresh corner<p>UP TO 45% OFF</p>
+            </div>
+            <div class="cat-card">Indulgence corner<p>UP TO 60% OFF</p>
+            </div>
+            <div class="cat-card">Mobiles & electronics<p>UP TO 70% OFF</p>
+            </div>
+            <div class="cat-card">Groceries<p>UP TO 80% OFF</p>
+            </div>
+            <div class="cat-card">Home & kitchen<p>UP TO 90% OFF</p>
+            </div>
+            <div class="cat-card">Personal care<p>UP TO 60% OFF</p>
+            </div>
+            <div class="cat-card">Baby care<p>UP TO 90% OFF</p>
+            </div>
+            <div class="cat-card">Toys<p>STARTS AT ₹49</p>
+            </div>
+        </div>
+
+
+        <div class="products">
+            <div class="product-card">
+                <span class="discount">15% OFF</span>
+                <button class="add-btn">+</button>
+                <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/NI_CATALOG/IMAGES/CIW/2025/1/3/c3a6e1b3-7877-4b7e-a764-a25ab487dda8_214_1.png"
+                    alt="Coca cola">
+                <p>4 MINS</p>
+                <h4>Coca-Cola Zero Soft Drink</h4>
+                <p>300 ml</p>
+                <div class="price">₹34 <del>₹40</del></div>
+            </div>
+
+            <div class="product-card">
+                <span class="discount">75% OFF</span>
+                <button class="add-btn">+</button>
+                <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/NI_CATALOG/IMAGES/CIW/2025/4/11/91c078a8-a07d-43d4-a00f-7c6724d63b74_62220_1.png"
+                    alt="Reusable Bag">
+                <p>4 MINS</p>
+                <h4>Jamfro Transparent Bag</h4>
+                <p>1 pack</p>
+                <div class="price">₹49 <del>₹199</del></div>
+            </div>
+
+            <div class="product-card">
+                <span class="discount">10% OFF</span>
+                <button class="add-btn">+</button>
+                <img
+                    src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/NI_CATALOG/IMAGES/CIW/2025/8/25/a6bfc853-f43d-490c-a29e-f7ff02fd2b0d_876275_1.png">
+                <p>4 MINS</p>
+                <h4>Royal Canin Maxi Puppy</h4>
+                <p>4 Kg</p>
+                <div class="price">₹3465 <del>₹3880</del></div>
+            </div>
+
+            <div class="product-card">
+                <span class="discount">22% OFF</span>
+                <button class="add-btn">+</button>
+                <img src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/NI_CATALOG/IMAGES/CIW/2025/6/2/4cf4b13b-17ac-477c-b607-b4335c181974_525613_1.png"
+                    alt="Protein">
+                <p>19 MINS</p>
+                <h4>MuscleBlaze Biozyme</h4>
+                <p>2 Kg</p>
+                <div class="price">₹4899 <del>₹6299</del></div>
+            </div>
+            <div class="product-card">
+                <span class="discount">10% OFF</span>
+                <button class="add-btn">+</button>
+                <img
+                    src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/NI_CATALOG/IMAGES/CIW/2024/11/21/d43ccd0d-5602-4ceb-8073-cf019446e1dc_602.png">
+                <p>4 MINS</p>
+                <h4>Red Bull Energy Drink Multipack</h4>
+                <p>4 pieces</p>
+                <div class="price">₹432 <del>₹400</del></div>
+            </div> <br> <br>
+
+
+
+            <div class="product-card">
+                <span class="discount">10% OFF</span>
+                <button class="add-btn">+</button>
+                <img
+                    src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/NI_CATALOG/IMAGES/CIW/2025/9/20/fe817f08-285e-4412-a6a1-0745fd569dc9_26282_1.png">
+                <p>4 MINS</p>
+                <h4>Purepet clumping lavender fragrance</h4>
+                <p>5 kg</p>
+                <div class="price">₹272<del>₹320</del></div>
+            </div>
+
+
+
+
+            <div class="product-card">
+                <span class="discount">10% OFF</span>
+                <button class="add-btn">+</button>
+                <img
+                    src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/NI_CATALOG/IMAGES/CIW/2025/4/28/ff7ee6ea-ec25-4487-85d5-92289fbe2d02_34886_1.png">
+                <p>4 MINS</p>
+                <h4>NAKPRO 100% pea Protein Isolate...</h4>
+                <p>1 Kg</p>
+                <div class="price">₹1077 <del>₹400</del></div>
+            </div>
+
+
+
+
+            <div class="product-card-hotdeals">
+                <span class="discount">10% OFF</span>
+                <button class="add-btn">+</button>
+                <img
+                    src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/765ff374dd4023fde2d3936ec482814d">
+                <p>4 MINS</p>
+                <h4>Red Bull Energy Drink Multipack</h4>
+                <p>4 pieces</p>
+                <div class="price">₹432 <del>₹400</del></div>
+            </div>
+
+        </div>
+        <div class="products-y">
+            <div class="product-card-hotdeals">
+                <span class="discount">19% OFF</span>
+                <button class="add-btn">+</button>
+                <img
+                    src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/5abfb3f08ea92d31125ca290bb0edc1b">
+                <p>4 MINS</p>
+                <h4>Corrianders</h4>
+                <p>4 pieces</p>
+                <div class="price">₹29<del>₹36</del></div>
+            </div>
+            <div class="product-card-hotdeals">
+                <span class="discount">10% OFF</span>
+                <button class="add-btn">+</button>
+                <img
+                    src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/NI_CATALOG/IMAGES/CIW/2025/9/20/9dcdda70-4fd6-4399-b28a-5ec84c55188c_2435_1.png">
+                <p>4 MINS</p>
+                <h4>Sunpure refiined sunflower oil</h4>
+                <p>4 pieces</p>
+                <div class="price">₹22 <del>₹36</del></div>
+            </div>
+            <div class="product-card-hotdeals">
+                <span class="discount">19% OFF</span>
+                <button class="add-btn">+</button>
+                <img
+                    src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/e14f5d679f7ac81a64b7ae831afcfe9a">
+                <p>4 MINS</p>
+                <h4>Banana</h4>
+                <p>4 pieces</p>
+                <div class="price">₹29<del>₹36</del></div>
+            </div>
+            <div class="product-card-hotdeals">
+                <span class="discount">10% OFF</span>
+                <button class="add-btn">+</button>
+                <img
+                    src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/054e83b5ebe789cf4b7b146319df4cfc">
+                <h4>Tomatoes</h4>
+
+                <p>4 pieces</p>
+                <div class="price">₹432 <del>₹400</del></div>
+            </div>
+            <div class="product-card-hotdeals">
+                <span class="discount">10% OFF</span>
+                <button class="add-btn">+</button>
+                <img
+                    src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/5a167894463a877a59b4cd0d3722ef34">
+                <p>4 pieces</p>
+                <h4>Green chilli....</h4>
+                <div class="price">₹432 <del>₹400</del></div>
+            </div>
+            <div class="product-card-hotdeals">
+                <span class="discount">10% OFF</span>
+                <button class="add-btn">+</button>
+                <img
+                    src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/NI_CATALOG/IMAGES/CIW/2025/1/15/d81d80c8-9153-4e88-9cb1-4eb5f01b412e_1108.png">
+                <h4>Potato</h4>
+                <span class="discount">25% OFF</span>
+                <div class="price">₹25 <del>₹50</del></div>
+            </div>
+
+            <div class="product-card-hotdeals">
+                <span class="discount">10% OFF</span>
+                <button class="add-btn">+</button>
+                <img
+                    src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/af111834c1c60dcfb6fc561f6fdace2d">
+                <p>4 MINS</p>
+                <h4>Banana</h4>
+                <p>4 pieces</p>
+                <div class="price">₹432 <del>₹400</del></div>
+            </div>
+
+            <div class="product-card-hotdeals">
+                <span class="discount">12% OFF</span>
+                <button class="add-btn">+</button>
+                <img
+                    src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/NI_CATALOG/IMAGES/CIW/2025/5/10/1a7eb2d6-cfdb-4243-9de7-feaa3c1992e2_82_1.png">
+                <p>4 MINS</p>
+                <h4>Maggie</h4>
+                <p>4 pieces</p>
+                <div class="price">₹40<del>₹62</del></div>
+            </div>
+            <div class="product-card-hotdeals">
+                <span class="discount">10% OFF</span>
+                <button class="add-btn">+</button>
+                <img
+                    src="https://instamart-media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_200/NI_CATALOG/IMAGES/CIW/2024/8/1/fa7985a8-2af4-4b49-9269-ede096886686_4252_1.png">
+                <p>8 MINS</p>
+                <h4>lays</h4>
+                <p>4 packets</p>
+                <div class="price">₹50 <del>₹60</del></div>
+            </div>
+          
+    </div>
+
+
+
+
+    </div>
+</body>
+
+</html>
